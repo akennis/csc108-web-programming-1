@@ -1,0 +1,51 @@
+name: Request access to instructor materials
+description: Educators can ask for read access to the private csc108-web-programming-1-teach repository (solutions, hidden tests, exams).
+title: "Access request: <your institution>"
+labels: ["access-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The private repository holds lab solutions, hidden autograder tests, the exam bank and exams,
+        so access is limited to educators. **This issue is public: do not include an email address,
+        phone number or other personal details.** You will be added as a read-only collaborator to
+        the GitHub account named below, and GitHub will notify you there.
+  - type: input
+    id: github
+    attributes:
+      label: GitHub username
+      description: The account to add as a read-only collaborator.
+      placeholder: octocat
+    validations:
+      required: true
+  - type: input
+    id: institution
+    attributes:
+      label: Institution
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: Your role and the course you teach
+      placeholder: Instructor, CIS 210 Web Development
+    validations:
+      required: true
+  - type: input
+    id: verify
+    attributes:
+      label: A public page that shows your teaching role (optional)
+      description: For example a faculty directory page on your institution's website.
+  - type: textarea
+    id: use
+    attributes:
+      label: How you plan to use the materials
+    validations:
+      required: true
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Keeping answers private
+      options:
+        - label: I will not publish or share solutions, hidden tests, or exams where students can find them.
+          required: true

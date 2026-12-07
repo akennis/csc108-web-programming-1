@@ -1,0 +1,31 @@
+# CSC108 public repository: student files ONLY.
+#
+# This is an allow-list. Everything is ignored except the README, the syllabus, the issue form,
+# student notebooks, slide PDFs and practice exam notebooks. Raw solutions, answer keys and real
+# exams are never public: teachers hand out keys and exams themselves. Everything else (sources, decks,
+# instructor notebooks, graders, exam bank, guides, course files, the skill) lives in the
+# private sibling repo ../csc108-teach, and its check_week.py FAILs if anything else appears here.
+
+/*
+!/.gitignore
+!/README.md
+!/CSC108 - Syllabus.md
+!/.github/
+/.github/*
+!/.github/ISSUE_TEMPLATE/
+
+!/lessons/
+/lessons/*/*
+!/lessons/*/w[0-9][0-9]s[12]-chapter.ipynb
+!/lessons/*/w[0-9][0-9]s[12]-lecture.ipynb
+!/lessons/*/w[0-9][0-9]s[12]-demo.ipynb
+!/lessons/*/w[0-9][0-9]s[12]-lab.ipynb
+!/lessons/*/w[0-9][0-9]s[12]-slides.pdf
+
+!/exams/
+/exams/*/*
+!/exams/*/exam[1-3]-practice.ipynb
+
+# Local notebook runs: every notebook's setup cell moves into csc108-work/ and writes all its files
+# (app.py, templates/, server.log, uploads, ...) there. Never commit them, wherever they appear.
+csc108-work/
